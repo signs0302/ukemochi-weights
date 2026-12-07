@@ -1,0 +1,66 @@
+Ukemochi Model Weights License
+
+Copyright (C) 2020 Kizashi Nakano, Daichi Horita
+Copyright (C) 2020 中野萌士，堀田大地
+
+This license applies to the model weights file `ukemochi_yolov3_uecfood100.pt`
+distributed from https://github.com/signs0302/ukemochi-weights (the "Weights").
+
+1. Permitted use
+   You may download and use the Weights for research purposes only.
+
+2. Restrictions
+   a. You may not use the Weights for any purpose other than research,
+      including commercial use.
+   b. You may not redistribute the Weights to third parties. Refer others to
+      https://github.com/signs0302/ukemochi-weights instead.
+
+3. Attribution
+   When you publish results obtained with the Weights, keep the copyright
+   notice above and state that the Weights were trained on the UEC FOOD-100
+   dataset.
+
+4. Training data
+   The Weights were trained on the UEC FOOD-100 dataset, which is provided
+   for research use only. The restrictions in section 2 follow from that
+   condition.
+
+5. No warranty
+   THE WEIGHTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+   ARISING FROM THE USE OF THE WEIGHTS.
+
+This license covers the Weights only. The Ukemochi server code is distributed
+separately under the GNU General Public License version 3.
+
+----------------------------------------------------------------------------
+
+日本語（参考訳。英語の文面を正とします）
+
+このライセンスは、https://github.com/signs0302/ukemochi-weights で配布する
+モデルの重み `ukemochi_yolov3_uecfood100.pt`（以下「重み」）に適用されます。
+
+1. 許される利用
+   重みは、研究目的に限り、ダウンロードして利用できます。
+
+2. 制限
+   a. 商用を含む、研究目的以外の利用はできません。
+   b. 重みを第三者に再配布できません。入手先として
+      https://github.com/signs0302/ukemochi-weights を案内してください。
+
+3. 表示
+   重みを使って得た成果を発表するときは、上の著作権表示を残し、重みが
+   UEC FOOD-100 データセットで学習したものであることを記してください。
+
+4. 学習データ
+   重みは UEC FOOD-100 データセットで学習したものです。UEC FOOD-100 は
+   研究目的での利用に限って提供されており、2 の制限はその条件によります。
+
+5. 無保証
+   重みは現状のまま提供され、明示・黙示を問わず、いかなる保証もありません。
+   著作権者は、重みの利用から生じる損害について責任を負いません。
+
+このライセンスの対象は重みだけです。Ukemochi サーバーのコードは、
+GNU General Public License version 3 で別に配布しています。
